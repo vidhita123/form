@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend> registration form </legend>
+        <label> name </label><br>
+        <input type="text" id="name"><br><br>
+        <label> email ID </label><br>
+        <input type="text" id="email"><br><br>
+        <label> contact number (it will be hidden) </label><br>
+        <input type="password" id="contact"><br><br>
+        <label> gender</label><br>
+        <input type="radio" id="female" name="gender" value="female">female<br>
+        <input type="radio" id="male" name="gender" value="male">male<br><br>
+        <label> favourite city</label><br>
+        <input type="checkbox" id="city" value="kathmandu">kathmandu<br>
+        <input type="checkbox" id="city" value="lalitpur">lalitpur<br><br>
+        <label> birthdate</label><br>
+        <input type="date" id="birthdate"><br><br>
+        <label> favourite subject</label><br>
+        <select>
+            <option value="maths">math</option>
+            <option value="science">science</option>
+            <option value="english">english</option>
+            <option value="o.math">o.math</option>
+        </select><br>
+        <button> submit</button>
+        </fieldset>
+    </form>
+</body>
+</html>
